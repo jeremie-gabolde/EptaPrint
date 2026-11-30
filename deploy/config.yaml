@@ -1,0 +1,16 @@
+# Low-resource defaults for Raspberry Pi Zero
+feature:
+  sdSupport: false
+  temperatureGraph: false
+printerConnection:
+  autorefresh: false
+temperature:
+  sendAutomatically: true
+  sendAutomaticallyAfter: 1
+server:
+  onlineCheck:
+    enabled: false
+  pluginBlocklist:
+    enabled: false
+webcam:
+  webcamEnabled: false
